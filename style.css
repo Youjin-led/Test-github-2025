@@ -1,0 +1,26 @@
+*{
+    font-style: italic;
+}
+h1 {
+    color: blue;
+word-spacing: 15px;
+}
+
+H2{
+    color: aquamarine;
+}
+
+
+H3,P {
+    color: rgb(91, 24, 117);
+}
+
+
+p a {
+    color: brown;
+}
+
+label  {
+    color: blue;
+
+}
